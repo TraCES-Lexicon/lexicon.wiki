@@ -15,7 +15,7 @@ The intereface to this tool is a self standing app querying the lexicon tool api
 * definition of Dillmann API for interrogation from lexicon tool
 * definition of Lexicon API for interrogatio from lexicon app
 
-### lexicon app
+### lexicon tool
 The lexicon app will enforce a structure on the data, doing computation to analyze strings and patterns and to return alternatives and results 
 
 [lexicon model](https://github.com/TraCES-Lexicon/lexicon/row/master/LexiconModell.pdf)
@@ -29,11 +29,32 @@ The lexicon app will enforce a structure on the data, doing computation to analy
 * Each unit with meaning should be analyzed to recognize the vocalic schema (numeric series) and the letter series used to compose the expected lemma
 * computed patterns from source texts should be analyzable
 
-### 
+### lexicon interface website
+
+On a set of different imputs will display: 
+* results from the lexicon which will contain links to relevant API calls to the Dictionary and Texts sources
+* will visualize and allow interaction with the API results returned. 
+
+On the input of any geez or normalized/transcribed string will return using the morphological tool a series of possible matches. This will be used from the lexicon tool to query The Digital Dillmann (and eventually other dictionaries) to get definitions and links to selected examples in the dictionaries
+BM to return a KWIC list of text records containing the string or alternative morphological variations of it
+Interrogate for quantities the BM corpus
+The Traces annotated corpus
+It will interrogate these data sources and mash up the returned results to offer the use the views needed in the lexicon.
+On request it will use the ROOT TOOL to compute variants and derivated forms from a given root as in https://sedra.bethmardutho.org/lexeme/paradigm 
+The visualization will be presented as in http://cal.huc.edu/oneentry.php?lemma=ktb%20V&cits=all
+And query again the above mentioned data sources
+The lexicon will allow users to add further annotations not directly editing the data but adding a layer of annotations in a format and with a method to be defined 
+
+
 
 ## roadmap 
+TraCES annotated data should be moved to Beta Masahefts
+logic of the tool should be set in place and start to be testable.
+BM and Dillmann API to be defined
+Lexicon API defined
+LExicon Website development
 
-## timeline
+### timeline
 
 ## roles and responsibilities
 
