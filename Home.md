@@ -15,6 +15,8 @@ The intereface to this tool is a self standing app querying the lexicon tool api
 * definition of Dillmann API for interrogation from lexicon tool
 * definition of Lexicon API for interrogatio from lexicon app
 
+![Lexicon API interaction with sources](https://docs.google.com/drawings/d/1YPHs8YHgxUwVE-CEQPJsS3FdHur7ph6S-oqaXY8DKio/pub?w=960&h=720)
+
 ### lexicon tool
 The lexicon app will enforce a structure on the data, doing computation to analyze strings and patterns and to return alternatives and results 
 
