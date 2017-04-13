@@ -25,3 +25,6 @@ The lexicon app will enforce a structure on the data, doing computation to analy
 ## roles and responsibilities
 
 ## requirements
+
+lexicon backend and frontend requirement are listed in this repo as issues with appropriate labels.
+[Dictionary requirements are here](https://github.com/SChAth/dillmann/issues)
