@@ -19,6 +19,16 @@ The intereface to this tool is a self standing app querying the lexicon tool api
 The lexicon app will enforce a structure on the data, doing computation to analyze strings and patterns and to return alternatives and results 
 
 [lexicon model](https://github.com/TraCES-Lexicon/lexicon/row/master/LexiconModell.pdf)
+
+* This tool should take as input any single word and split it into parts determining as much as possible of its structure and possible roots. 
+* It should output this information as a list of possible matching roots and as well as the result of the analysis performed.
+* The geez or transcription string should be mapped to an alphanumeric pattern in a dictionary of arrays representing the fidel.
+* The vocalic patterns should be stored separately
+* The possible prefixes and suffixes should be stored separately as patterns
+* The returned alphanumeric representation should be parsed to be split in any possible units of meaning
+* Each unit with meaning should be analyzed to recognize the vocalic schema (numeric series) and the letter series used to compose the expected lemma
+* computed patterns from source texts should be analyzable
+
 ### 
 
 ## roadmap 
