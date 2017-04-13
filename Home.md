@@ -8,9 +8,12 @@ The tool developed in this repo is the lexicon software component, querying and 
 The intereface to this tool is a self standing app querying the lexicon tool api.
 
 ## products list
-* lexicon app: needs to perform analysis of strings and patterns, query source data annotated and not and return meaningfull results ready for display in a website.
-* lexicon website : offers the services of the lexicon api and displays the results returned.
+* lexicon tool : needs to perform analysis of strings and patterns, query source data annotated and not and return meaningfull results ready for display in a website.
+* lexicon app : offers the services of the lexicon api and displays the results returned.
 * [Geez dictionaries online](https://github.com/SChAth/dillmann)
+* definition of BM API for interrogation from Lexicon tool
+* definition of Dillmann API for interrogation from lexicon tool
+* definition of Lexicon API for interrogatio from lexicon app
 
 ### lexicon app
 The lexicon app will enforce a structure on the data, doing computation to analyze strings and patterns and to return alternatives and results 
