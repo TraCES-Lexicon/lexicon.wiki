@@ -1,5 +1,8 @@
 # A Geez Lexicon
 
+## target groups
+same as the GETA tool. 
+
 ## general structure of the resources of HLCES
 ![Model](https://docs.google.com/drawings/d/1hTlhaG9gYfpRJT2iE9gIFZJVva0VrjFNWTLSIKjhp2U/pub?w=1312&h=716)
 
