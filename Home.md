@@ -22,7 +22,7 @@ The intereface to this tool is a self standing app querying the lexicon tool api
 
 ### lexicon tool
 
-Responsible: [@sdruskat](http://github.com/users/sdruskat/)
+Responsible: [@sdruskat](http://github.com/sdruskat/)
 
 Specifications: <https://swaggerhub.com/apis/sdruskat/traces-lexicon-api/1.0.0-SNAPSHOT>
 
